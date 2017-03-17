@@ -50,9 +50,8 @@ libbouncycastle1.46-java-doc_1.46-1_all.deb
 |-
 |Release notes
 |'''What's new:'''<BR>
-This is the initial release of jOCCI, a Java library implementing the OCCI protocol for use mainly in client-sideproducts.
+This is the initial release of jOCCI, a Java library implementing the OCCI protocol for use mainly in client-side products.
 <P>
-Thanks to Georgios Bitzes for helping with the issue.<BR>
 '''Installation and configuration:'''<BR>
 There is no installation, the packages will be brought in by a depending application. Similarly, upgrades will be brought in with updates of the depending application where applicable.<BR>
 '''Known issues:'''<BR>
